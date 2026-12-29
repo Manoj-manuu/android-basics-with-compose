@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="Title">Manoj C S</string>
+    <string name="description">Android Developer Extraordinaire</string>
+    <string name="mob">91+ 123456458</string>
+    <string name="share">"@AndroidDev"</string>
+    <string name="mail">manojchitrgarr@gmail.com</string>
+</resources>
